@@ -1,0 +1,11 @@
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/bin/Debug/net8.0/Auth.Infrastructure.deps.json
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/bin/Debug/net8.0/Auth.Infrastructure.dll
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/bin/Debug/net8.0/Auth.Infrastructure.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/Auth.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/Auth.Infrastructure.AssemblyInfoInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/Auth.Infrastructure.AssemblyInfo.cs
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/Auth.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/Auth.Infrastructure.dll
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/refint/Auth.Infrastructure.dll
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/Auth.Infrastructure.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Infrastructure/obj/Debug/net8.0/ref/Auth.Infrastructure.dll

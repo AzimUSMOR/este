@@ -1,0 +1,11 @@
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/bin/Debug/net8.0/Auth.Application.deps.json
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/bin/Debug/net8.0/Auth.Application.dll
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/bin/Debug/net8.0/Auth.Application.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/Auth.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/Auth.Application.AssemblyInfoInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/Auth.Application.AssemblyInfo.cs
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/Auth.Application.csproj.CoreCompileInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/Auth.Application.dll
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/refint/Auth.Application.dll
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/Auth.Application.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Authentication/Auth.Application/obj/Debug/net8.0/ref/Auth.Application.dll

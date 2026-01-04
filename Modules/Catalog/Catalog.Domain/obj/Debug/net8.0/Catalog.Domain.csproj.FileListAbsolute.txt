@@ -1,0 +1,11 @@
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/bin/Debug/net8.0/Catalog.Domain.deps.json
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/bin/Debug/net8.0/Catalog.Domain.dll
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/bin/Debug/net8.0/Catalog.Domain.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/Catalog.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/Catalog.Domain.AssemblyInfoInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/Catalog.Domain.AssemblyInfo.cs
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/Catalog.Domain.csproj.CoreCompileInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/Catalog.Domain.dll
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/refint/Catalog.Domain.dll
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/Catalog.Domain.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Catalog/Catalog.Domain/obj/Debug/net8.0/ref/Catalog.Domain.dll

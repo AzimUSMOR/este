@@ -1,0 +1,11 @@
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/bin/Debug/net8.0/Schedule.Application.deps.json
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/bin/Debug/net8.0/Schedule.Application.dll
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/bin/Debug/net8.0/Schedule.Application.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/Schedule.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/Schedule.Application.AssemblyInfoInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/Schedule.Application.AssemblyInfo.cs
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/Schedule.Application.csproj.CoreCompileInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/Schedule.Application.dll
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/refint/Schedule.Application.dll
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/Schedule.Application.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Schedule/Schedule.Application/obj/Debug/net8.0/ref/Schedule.Application.dll

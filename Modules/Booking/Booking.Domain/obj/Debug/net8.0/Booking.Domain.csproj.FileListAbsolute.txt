@@ -1,0 +1,11 @@
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/bin/Debug/net8.0/Booking.Domain.deps.json
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/bin/Debug/net8.0/Booking.Domain.dll
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/bin/Debug/net8.0/Booking.Domain.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/Booking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/Booking.Domain.AssemblyInfoInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/Booking.Domain.AssemblyInfo.cs
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/Booking.Domain.csproj.CoreCompileInputs.cache
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/Booking.Domain.dll
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/refint/Booking.Domain.dll
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/Booking.Domain.pdb
+/Users/azim/Desktop/Projects/este3/Modules/Booking/Booking.Domain/obj/Debug/net8.0/ref/Booking.Domain.dll
